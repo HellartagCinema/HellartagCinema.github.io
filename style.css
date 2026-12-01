@@ -459,6 +459,40 @@ a { text-decoration: none; }
   color: #5F5E5A;
 }
 
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.fb-btn,
+.ig-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 22px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: filter 0.2s, transform 0.2s;
+}
+
+.fb-btn {
+  background: #1877f2;
+}
+
+.ig-btn {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.fb-btn:hover,
+.ig-btn:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
 /* ==============================================
    BLACKICE TECH — LUXURY MOTION SET
    NAVY BLUE | GOLD | CERAMIC WHITE | BLACK
